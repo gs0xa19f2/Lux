@@ -1,0 +1,8 @@
+gigachat>=0.1.30
+yandex-book-api>=0.1.0
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+pytest-asyncio>=0.23.0

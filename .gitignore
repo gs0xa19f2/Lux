@@ -1,0 +1,25 @@
+# IDE & System
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python Virtualenv
+.venv/
+env/
+venv/
+
+# Environment & Secrets
+.env
+user_dump.json
+
+# Local Vector DB & Dynamic Runtime Cache
+chroma_db/
+reading_history.json
+verified_books.json
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
